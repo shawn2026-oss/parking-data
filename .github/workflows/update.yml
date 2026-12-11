@@ -1,0 +1,45 @@
+name: 更新停車名單
+
+on:
+  schedule:
+    - cron: "47 23 * * 0"   # 台北時間每週一 07:47
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-parking
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安裝套件
+        run: pip install requests beautifulsoup4 pytest
+
+      - name: 離線測試（防呆邏輯沒壞才往下跑）
+        run: python -m pytest scripts/test_update.py -q
+
+      - name: 抓取並更新
+        run: python scripts/update.py --json parking-lots.json --commit-msg "$RUNNER_TEMP/commit-msg.txt"
+
+      - name: 有變動才 commit
+        run: |
+          if git diff --quiet -- parking-lots.json; then
+            echo "名單沒有變動，不 commit。"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add parking-lots.json
+          git commit -F "$RUNNER_TEMP/commit-msg.txt"
+          git push
