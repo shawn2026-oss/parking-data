@@ -9,12 +9,13 @@
     ],
     "parkinsysUntil": "115/12/31",
     "period": "115年2月1日至116年1月31日",
-    "sourceUpdated": "2026-12-07",
+    "sourceUpdated": "2026-12-14",
     "thresholdTwd": 12000,
-    "updatedAt": "2026-12-11T09:44:06.671Z"
+    "updatedAt": "2026-12-14T10:59:53.000Z"
   },
-  "count": 1447,
-  "source_updated": "2026-12-07",
+  "count": 1457,
+  "source_updated": "2026-12-14",
+  "maxId": 1464,
   "lots": [
     {
       "address": "南投縣南投市文昌街19號",
@@ -146,7 +147,7 @@
       "heightM": null,
       "id": 843,
       "lat": 23.966953279135556,
-      "lng": 120.97260413532176,
+      "lng": 120.97260413532177,
       "name": "埔里平等場",
       "outdoor": true,
       "spaces": 32
@@ -326,7 +327,7 @@
       "heightM": null,
       "id": 739,
       "lat": 24.18631917337636,
-      "lng": 120.68903202211835,
+      "lng": 120.68903202211837,
       "name": "台中昌平三場",
       "outdoor": true,
       "spaces": 17
@@ -715,7 +716,7 @@
       "district": "北屯區",
       "heightM": null,
       "id": 744,
-      "lat": 24.178301158358305,
+      "lat": 24.178301158358302,
       "lng": 120.72263343403952,
       "name": "台中和順場",
       "outdoor": true,
@@ -2973,21 +2974,6 @@
       "spaces": null
     },
     {
-      "address": "台中市烏日區明德街130號旁停車場",
-      "brands": [
-        "dodohome"
-      ],
-      "city": "台中市",
-      "district": "烏日區",
-      "heightM": null,
-      "id": 164,
-      "lat": 24.10765,
-      "lng": 120.634891,
-      "name": "烏日明德站",
-      "outdoor": false,
-      "spaces": null
-    },
-    {
       "address": "台中市烏日區台中市烏日區三榮九路9、11號 停車場",
       "brands": [
         "vivipark"
@@ -3100,7 +3086,7 @@
       ],
       "city": "台中市",
       "district": "西區",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 770,
       "lat": 24.1513834,
       "lng": 120.6640275,
@@ -3463,7 +3449,7 @@
       "heightM": null,
       "id": 743,
       "lat": 24.18563123450336,
-      "lng": 120.63832459740772,
+      "lng": 120.63832459740773,
       "name": "台中漢翔場",
       "outdoor": true,
       "spaces": 50
@@ -3484,6 +3470,21 @@
       "spaces": null
     },
     {
+      "address": "台中市西屯區經貿一路89號旁停車場",
+      "brands": [
+        "dodohome"
+      ],
+      "city": "台中市",
+      "district": "西屯區",
+      "heightM": null,
+      "id": 1451,
+      "lat": 24.182647,
+      "lng": 120.664134,
+      "name": "台中經貿一路站",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
       "address": "台中市西屯區經貿九路566號旁空地",
       "brands": [
         "utg"
@@ -3493,7 +3494,7 @@
       "heightM": null,
       "id": 741,
       "lat": 24.19022977694619,
-      "lng": 120.641439278919,
+      "lng": 120.64143927891901,
       "name": "台中經貿九場",
       "outdoor": true,
       "spaces": 22
@@ -4375,7 +4376,7 @@
       ],
       "city": "台北市",
       "district": "",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 693,
       "lat": 25.052131,
       "lng": 121.535502,
@@ -4450,7 +4451,7 @@
       ],
       "city": "台北市",
       "district": "",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 698,
       "lat": 25.0425518398626,
       "lng": 121.51213085767483,
@@ -4527,7 +4528,7 @@
       ],
       "city": "台北市",
       "district": "中山區",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 654,
       "lat": 25.050971,
       "lng": 121.525153,
@@ -4551,6 +4552,21 @@
       "spaces": null
     },
     {
+      "address": "台北市中山區中山北路2段42巷22號旁停車場",
+      "brands": [
+        "dodohome"
+      ],
+      "city": "台北市",
+      "district": "中山區",
+      "heightM": null,
+      "id": 1448,
+      "lat": 25.054648,
+      "lng": 121.521324,
+      "name": "中山北2站",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
       "address": "台北市中山區台北市中山區松江路96號",
       "brands": [
         "vivipark"
@@ -4563,6 +4579,21 @@
       "lng": 121.5321811,
       "name": "中山松江停車場",
       "outdoor": false,
+      "spaces": null
+    },
+    {
+      "address": "台北市中山區中山北路2段44巷及46巷中間",
+      "brands": [
+        "dodohome"
+      ],
+      "city": "台北市",
+      "district": "中山區",
+      "heightM": null,
+      "id": 1449,
+      "lat": 25.055286,
+      "lng": 121.521675,
+      "name": "中山運動中心旁平面站",
+      "outdoor": true,
       "spaces": null
     },
     {
@@ -4664,7 +4695,7 @@
       "district": "中山區",
       "heightM": null,
       "id": 641,
-      "lat": 25.05732033483652,
+      "lat": 25.057320334836522,
       "lng": 121.53623104634995,
       "name": "大同高中場",
       "outdoor": false,
@@ -5487,7 +5518,7 @@
       ],
       "city": "台北市",
       "district": "中正區",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 695,
       "lat": 25.042887,
       "lng": 121.529645,
@@ -6188,7 +6219,7 @@
       "spaces": null
     },
     {
-      "address": "台北市內湖區堤頂大道二段407巷20弄35號對面(大場入口在巷子內)<br>堤頂大道二段473號旁(小場入口在堤頂大道上)",
+      "address": "台北市內湖區堤頂大道二段407巷20弄35號對面(大場入口在巷子內)；堤頂大道二段473號旁(小場入口在堤頂大道上)",
       "brands": [
         "utg"
       ],
@@ -6655,6 +6686,21 @@
       "spaces": null
     },
     {
+      "address": "北投區中央北路4段542號旁",
+      "brands": [
+        "carmochi"
+      ],
+      "city": "台北市",
+      "district": "北投區",
+      "heightM": null,
+      "id": 1453,
+      "lat": 25.127277,
+      "lng": 121.4667799,
+      "name": "中央北路四段",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
       "address": "台北市北投區進賢路、復興路口停車場",
       "brands": [
         "dodohome"
@@ -6867,6 +6913,21 @@
       "lng": 121.526131,
       "name": "國雲行義路平面停車場",
       "outdoor": true,
+      "spaces": null
+    },
+    {
+      "address": "北投區大度路3段301巷旁",
+      "brands": [
+        "carmochi"
+      ],
+      "city": "台北市",
+      "district": "北投區",
+      "heightM": null,
+      "id": 1454,
+      "lat": 25.117646,
+      "lng": 121.464488,
+      "name": "城市車旅關渡醫院旁",
+      "outdoor": false,
       "spaces": null
     },
     {
@@ -7172,6 +7233,21 @@
       "spaces": null
     },
     {
+      "address": "台北市士林區承德路5段55號1~2樓停車場",
+      "brands": [
+        "dodohome"
+      ],
+      "city": "台北市",
+      "district": "士林區",
+      "heightM": null,
+      "id": 1450,
+      "lat": 25.098235,
+      "lng": 121.514833,
+      "name": "兒童新樂園站",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
       "address": "士林區前港街45號",
       "brands": [
         "carmochi"
@@ -7301,8 +7377,8 @@
       "district": "士林區",
       "heightM": null,
       "id": 527,
-      "lat": 25.105625624640226,
-      "lng": 121.52200875538284,
+      "lat": 25.105625624640222,
+      "lng": 121.52200875538283,
       "name": "天母家樂福",
       "outdoor": false,
       "spaces": null
@@ -8307,7 +8383,7 @@
       ],
       "city": "台北市",
       "district": "松山區",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 672,
       "lat": 25.049749,
       "lng": 121.556964,
@@ -8446,7 +8522,7 @@
       "heightM": 1.9,
       "id": 638,
       "lat": 25.046553680998848,
-      "lng": 121.55699456976808,
+      "lng": 121.55699456976807,
       "name": "延吉好室場",
       "outdoor": false,
       "spaces": 114
@@ -8533,7 +8609,7 @@
       ],
       "city": "台北市",
       "district": "松山區",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 680,
       "lat": 25.049132,
       "lng": 121.567437,
@@ -8852,7 +8928,7 @@
       "heightM": 2.3,
       "id": 640,
       "lat": 25.03343235318666,
-      "lng": 121.49002317866616,
+      "lng": 121.49002317866615,
       "name": "萬華安居A場",
       "outdoor": false,
       "spaces": 76
@@ -9167,7 +9243,7 @@
       "heightM": null,
       "id": 805,
       "lat": 23.00731360905497,
-      "lng": 120.2188814289324,
+      "lng": 120.21888142893239,
       "name": "台南開元場",
       "outdoor": true,
       "spaces": 15
@@ -9263,21 +9339,6 @@
       "spaces": null
     },
     {
-      "address": "台南市南區新建路17巷與新興路533巷34弄交叉口停車場",
-      "brands": [
-        "dodohome"
-      ],
-      "city": "台南市",
-      "district": "南區",
-      "heightM": null,
-      "id": 335,
-      "lat": 22.97281,
-      "lng": 120.186455,
-      "name": "新建路17巷站",
-      "outdoor": false,
-      "spaces": null
-    },
-    {
       "address": "台南市南區台南市南區萬年六街與萬年一街交叉空地停車場",
       "brands": [
         "vivipark"
@@ -9304,21 +9365,6 @@
       "lat": 22.9795091,
       "lng": 120.1818254,
       "name": "虹韻文創停車場",
-      "outdoor": false,
-      "spaces": null
-    },
-    {
-      "address": "台南市善化區裕德路9號對面停車場",
-      "brands": [
-        "dodohome"
-      ],
-      "city": "台南市",
-      "district": "善化區",
-      "heightM": null,
-      "id": 334,
-      "lat": 23.133105,
-      "lng": 120.291004,
-      "name": "善化裕德路站",
       "outdoor": false,
       "spaces": null
     },
@@ -9424,21 +9470,6 @@
       "lat": 23.030791,
       "lng": 120.21285,
       "name": "安南安和站",
-      "outdoor": false,
-      "spaces": null
-    },
-    {
-      "address": "台南市安南區梅花一路170號旁停車場",
-      "brands": [
-        "dodohome"
-      ],
-      "city": "台南市",
-      "district": "安南區",
-      "heightM": null,
-      "id": 333,
-      "lat": 23.039292,
-      "lng": 120.199828,
-      "name": "梅花一路站",
       "outdoor": false,
       "spaces": null
     },
@@ -9828,7 +9859,7 @@
       "heightM": null,
       "id": 804,
       "lat": 22.984301141853905,
-      "lng": 120.24184416794029,
+      "lng": 120.24184416794027,
       "name": "台南裕忠場",
       "outdoor": false,
       "spaces": 19
@@ -9845,6 +9876,21 @@
       "lat": 22.987215,
       "lng": 120.229949,
       "name": "台南裕農場",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
+      "address": "東區崇德十六街38號對面",
+      "brands": [
+        "carmochi"
+      ],
+      "city": "台南市",
+      "district": "東區",
+      "heightM": null,
+      "id": 1464,
+      "lat": 22.9696483,
+      "lng": 120.2288827,
+      "name": "城市車旅台南竹篙厝二站",
       "outdoor": false,
       "spaces": null
     },
@@ -9920,36 +9966,6 @@
       "lat": 22.9818428,
       "lng": 120.2340559,
       "name": "鼎豐富農停車場",
-      "outdoor": false,
-      "spaces": null
-    },
-    {
-      "address": "台南市歸仁區歸仁七路46巷與歸仁七路30巷間停車場",
-      "brands": [
-        "dodohome"
-      ],
-      "city": "台南市",
-      "district": "歸仁區",
-      "heightM": null,
-      "id": 336,
-      "lat": 22.928047,
-      "lng": 120.288394,
-      "name": "歸仁七路站",
-      "outdoor": false,
-      "spaces": null
-    },
-    {
-      "address": "台南市歸仁區歸仁十三路一段111號旁停車場",
-      "brands": [
-        "dodohome"
-      ],
-      "city": "台南市",
-      "district": "歸仁區",
-      "heightM": null,
-      "id": 337,
-      "lat": 22.924218,
-      "lng": 120.290146,
-      "name": "歸仁十三路站",
       "outdoor": false,
       "spaces": null
     },
@@ -11350,6 +11366,21 @@
       "spaces": null
     },
     {
+      "address": "基隆市安樂區樂利三街150號停車場",
+      "brands": [
+        "dodohome"
+      ],
+      "city": "基隆市",
+      "district": "安樂區",
+      "heightM": null,
+      "id": 1452,
+      "lat": 25.126457,
+      "lng": 121.716675,
+      "name": "基隆樂利站",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
       "address": "基隆市安樂區基隆市安樂區武聖街49巷41號",
       "brands": [
         "vivipark"
@@ -11506,7 +11537,7 @@
       ],
       "city": "宜蘭縣",
       "district": "礁溪鄉",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 856,
       "lat": 24.82987,
       "lng": 121.772327,
@@ -12355,6 +12386,36 @@
       "spaces": null
     },
     {
+      "address": "南屯區文山三街203號對面",
+      "brands": [
+        "carmochi"
+      ],
+      "city": "彰化縣",
+      "district": "南屯區",
+      "heightM": null,
+      "id": 1463,
+      "lat": 24.176097,
+      "lng": 120.505534,
+      "name": "城市車旅中科大南屯站",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
+      "address": "后里區廣福里內東路廣成巷143號對面停車場",
+      "brands": [
+        "carmochi"
+      ],
+      "city": "彰化縣",
+      "district": "后里區",
+      "heightM": null,
+      "id": 1462,
+      "lat": 23.847634,
+      "lng": 120.428055,
+      "name": "城市車旅后森內東廣成站",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
       "address": "彰化縣和美鎮西興路321號停車場",
       "brands": [
         "dodohome"
@@ -12426,6 +12487,21 @@
       "lat": 23.9492853,
       "lng": 120.5273401,
       "name": "城市車旅衛生福利部彰化醫院站",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
+      "address": "彰化市中興路105號",
+      "brands": [
+        "carmochi"
+      ],
+      "city": "彰化縣",
+      "district": "彰化市",
+      "heightM": null,
+      "id": 1461,
+      "lat": 24.071552,
+      "lng": 120.5552527,
+      "name": "城市車旅彰化中興站",
       "outdoor": false,
       "spaces": null
     },
@@ -14751,7 +14827,7 @@
       ],
       "city": "新北市",
       "district": "永和區",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 737,
       "lat": 25.011663,
       "lng": 121.515551,
@@ -14846,7 +14922,7 @@
       "heightM": null,
       "id": 704,
       "lat": 25.073557157064457,
-      "lng": 121.675174031125,
+      "lng": 121.67517403112501,
       "name": "汐止保安場",
       "outdoor": true,
       "spaces": 26
@@ -14888,7 +14964,7 @@
       ],
       "city": "新北市",
       "district": "汐止區",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 712,
       "lat": 25.0687,
       "lng": 121.631468,
@@ -15944,7 +16020,7 @@
       "heightM": null,
       "id": 594,
       "lat": 24.82748581643435,
-      "lng": 121.08011149413568,
+      "lng": 121.08011149413569,
       "name": "新埔中正停車場",
       "outdoor": true,
       "spaces": null
@@ -16965,7 +17041,7 @@
       "heightM": null,
       "id": 773,
       "lat": 24.93198412528561,
-      "lng": 121.29318648023025,
+      "lng": 121.29318648023023,
       "name": "桃園興豐場",
       "outdoor": true,
       "spaces": 26
@@ -17076,17 +17152,17 @@
       "spaces": null
     },
     {
-      "address": "桃園市大園區致遠一路41號對面",
+      "address": "大園區致遠一路41號對面",
       "brands": [
         "carmochi"
       ],
       "city": "桃園市",
       "district": "大園區",
       "heightM": null,
-      "id": 1266,
-      "lat": 25.005341,
-      "lng": 121.211836,
-      "name": "鼎豐大象青山停車場（大園區致遠一路41號對面＿",
+      "id": 1459,
+      "lat": 25.0060675,
+      "lng": 121.2124948,
+      "name": "鼎豐大象青山停車場",
       "outdoor": false,
       "spaces": null
     },
@@ -17393,6 +17469,21 @@
       "spaces": null
     },
     {
+      "address": "桃園區民光東路與福元街口",
+      "brands": [
+        "carmochi"
+      ],
+      "city": "桃園市",
+      "district": "桃園區",
+      "heightM": null,
+      "id": 1460,
+      "lat": 25.00771,
+      "lng": 121.317227,
+      "name": "城市車旅桃園福元公園",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
       "address": "桃園區成功路三段1號",
       "brands": [
         "carmochi"
@@ -17507,7 +17598,7 @@
       "heightM": null,
       "id": 771,
       "lat": 25.009201828038115,
-      "lng": 121.30788392016512,
+      "lng": 121.30788392016511,
       "name": "桃園文昌場",
       "outdoor": true,
       "spaces": 19
@@ -17579,7 +17670,7 @@
       ],
       "city": "桃園市",
       "district": "桃園區",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 777,
       "lat": 24.999142,
       "lng": 121.302112,
@@ -18241,7 +18332,7 @@
       "district": "龜山區",
       "heightM": null,
       "id": 774,
-      "lat": 24.990417954884386,
+      "lat": 24.990417954884382,
       "lng": 121.3315929879951,
       "name": "龜山興達場",
       "outdoor": false,
@@ -18497,7 +18588,7 @@
       "heightM": null,
       "id": 865,
       "lat": 24.5520189216034,
-      "lng": 120.81718911661208,
+      "lng": 120.81718911661207,
       "name": "苗栗天雲場",
       "outdoor": true,
       "spaces": 20
@@ -19111,7 +19202,7 @@
       "district": "虎尾鎮",
       "heightM": null,
       "id": 593,
-      "lat": 23.733393499846255,
+      "lat": 23.733393499846258,
       "lng": 120.427461716313,
       "name": "虎尾台大停車場",
       "outdoor": false,
@@ -19597,6 +19688,21 @@
       "lat": 22.687126,
       "lng": 120.35021,
       "name": "城市車旅澄德段站",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
+      "address": "仁武區環湖路730號旁",
+      "brands": [
+        "carmochi"
+      ],
+      "city": "高雄市",
+      "district": "仁武區",
+      "heightM": null,
+      "id": 1458,
+      "lat": 22.7050638,
+      "lng": 120.3624601,
+      "name": "城市車旅觀音湖停車場",
       "outdoor": false,
       "spaces": null
     },
@@ -20300,7 +20406,7 @@
       ],
       "city": "高雄市",
       "district": "岡山區",
-      "heightM": 2,
+      "heightM": 2.0,
       "id": 830,
       "lat": 22.79625025440491,
       "lng": 120.29547279675678,
@@ -20365,6 +20471,21 @@
       "lat": 22.6888714,
       "lng": 120.3015972,
       "name": "城市車旅兒童公園北區",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
+      "address": "左營區蓮潭路158號對面",
+      "brands": [
+        "carmochi"
+      ],
+      "city": "高雄市",
+      "district": "左營區",
+      "heightM": null,
+      "id": 1456,
+      "lat": 22.6835852,
+      "lng": 120.2925283,
+      "name": "城市車旅天府宮站",
       "outdoor": false,
       "spaces": null
     },
@@ -20440,6 +20561,21 @@
       "lat": 22.664754,
       "lng": 120.310074,
       "name": "城市車旅左營辛亥站",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
+      "address": "左營區蓮潭路137號對面",
+      "brands": [
+        "carmochi"
+      ],
+      "city": "高雄市",
+      "district": "左營區",
+      "heightM": null,
+      "id": 1455,
+      "lat": 22.6835852,
+      "lng": 120.2925283,
+      "name": "城市車旅紫玄宮站",
       "outdoor": false,
       "spaces": null
     },
@@ -20648,8 +20784,8 @@
       "district": "新興區",
       "heightM": 1.8,
       "id": 831,
-      "lat": 22.63353586419661,
-      "lng": 120.3086279711552,
+      "lat": 22.633535864196606,
+      "lng": 120.30862797115519,
       "name": "高雄六合場",
       "outdoor": false,
       "spaces": 30
@@ -21267,6 +21403,21 @@
       "lat": 22.631445,
       "lng": 120.329225,
       "name": "高雄身修站",
+      "outdoor": false,
+      "spaces": null
+    },
+    {
+      "address": "鳥松區文前路108號對面",
+      "brands": [
+        "carmochi"
+      ],
+      "city": "高雄市",
+      "district": "鳥松區",
+      "heightM": null,
+      "id": 1457,
+      "lat": 22.6634406,
+      "lng": 120.361577,
+      "name": "城市車旅三亭攬勝",
       "outdoor": false,
       "spaces": null
     },
