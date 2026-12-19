@@ -28,6 +28,21 @@ BANK_URL = "https://park-park-go.com/parking/bank/%E8%81%AF%E9%82%A6.html"
 UA = "Mozilla/5.0 (compatible; parking-data-updater/1.0)"
 
 MIN_LOTS_PER_BRAND = 5
+
+# 人工查證限高：來源名單未標示、但已查證的場站（2026-12-19 查證）。
+# 世貿一館站 B1 限高 2.0m（世貿中心官網）；世貿站 B1 限高 3.8m、B2 限高 1.9m（TICC 官網，高車停 B1）。
+# 每週更新合併後套用，避免限高被洗掉、場站又被 App 預設篩選隱藏。
+HEIGHT_OVERRIDES = {
+    ("世貿一館站", "台北市信義區信義路五段5號B1停車場"): 2.0,
+    ("世貿站", "台北市信義區信義路5段1號B1-B2(台北國際會議中心)"): 3.8,
+}
+
+
+def apply_height_overrides(lots) -> None:
+    for lot in lots:
+        h = HEIGHT_OVERRIDES.get((lot.get("name", ""), clean_addr(lot.get("address", ""))))
+        if h is not None and (lot.get("heightM") is None or lot["heightM"] < h):
+            lot["heightM"] = h
 OUTDOOR_RE = re.compile(r"空地|平面|戶外")
 # 台灣本島＋澎湖＋金門＋馬祖
 TW_LAT = (21.5, 26.5)
@@ -231,6 +246,7 @@ def build(old: dict, fetched: dict[str, list[dict] | None], terms_new: dict, sou
         return None, report
 
     merged = merge_lots(per_brand)
+    apply_height_overrides(merged.values())
 
     max_id = max([old.get("maxId", 0)] + [l["id"] for l in old_lots])
     new_lots = []

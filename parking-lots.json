@@ -11,7 +11,7 @@
     "period": "115年2月1日至116年1月31日",
     "sourceUpdated": "2026-12-14",
     "thresholdTwd": 12000,
-    "updatedAt": "2026-12-14T10:59:53.000Z"
+    "updatedAt": "2026-12-19T04:56:16.000Z"
   },
   "count": 1457,
   "source_updated": "2026-12-14",
@@ -5623,7 +5623,7 @@
       ],
       "city": "台北市",
       "district": "信義區",
-      "heightM": null,
+      "heightM": 2.0,
       "id": 38,
       "lat": 25.033658,
       "lng": 121.563448,
@@ -5638,7 +5638,7 @@
       ],
       "city": "台北市",
       "district": "信義區",
-      "heightM": null,
+      "heightM": 3.8,
       "id": 39,
       "lat": 25.034167,
       "lng": 121.560727,

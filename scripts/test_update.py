@@ -126,3 +126,13 @@ def test_validation_rejects_bad_coords(old):
     lots = copy.deepcopy(old["lots"])
     lots[0]["lat"], lots[0]["lng"] = 31.2, 121.4   # 上海
     assert U.validate(lots, len(lots))
+
+
+def test_height_overrides_survive_update(old):
+    # 來源名單沒標限高時，人工查證表要把世貿兩場限高補回來，不被每週更新洗掉
+    lots = copy.deepcopy(old["lots"])
+    for l in lots:
+        if l["name"] in ("世貿一館站", "世貿站"):
+            l["heightM"] = None
+    out, rep = U.build(old, fetched_from(lots), {}, None, NOW)
+    assert out is None and rep.get("nochange"), rep
